@@ -15,11 +15,11 @@
             "id": 24560307,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:35:50Z",
-            "open_issues": 739,
+            "last_commit": "2026-11-28T20:39:43Z",
+            "open_issues": 742,
             "owner": "babel",
             "repo": "babel",
-            "stars": 44073,
+            "stars": 44074,
             "topics": [
               "ast",
               "babel",
@@ -96,7 +96,7 @@
             "open_issues": 81,
             "owner": "meta",
             "repo": "regenerator",
-            "stars": 3819,
+            "stars": 3820,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -886,7 +886,7 @@
                 "open_issues": 3,
                 "owner": "ngParty",
                 "repo": "broccoli-tsc",
-                "stars": 1,
+                "stars": 2,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:21:04.321Z"
@@ -967,7 +967,7 @@
             "open_issues": 67,
             "owner": "babel",
             "repo": "babel-loader",
-            "stars": 4831,
+            "stars": 4832,
             "topics": [
               "babel",
               "loader",
@@ -1420,7 +1420,7 @@
             "open_issues": 67,
             "owner": "babel",
             "repo": "babel-loader",
-            "stars": 4831,
+            "stars": 4832,
             "topics": [
               "babel",
               "loader",
@@ -1648,11 +1648,11 @@
             "id": 11481338,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:13:54Z",
+            "last_commit": "2026-11-28T17:29:55Z",
             "open_issues": 42,
             "owner": "zloirock",
             "repo": "core-js",
-            "stars": 25512,
+            "stars": 25515,
             "topics": [
               "ecmascript-proposals",
               "es2015",
@@ -1686,7 +1686,7 @@
             "open_issues": 26,
             "owner": "stefanpenner",
             "repo": "es6-promise",
-            "stars": 7242,
+            "stars": 7243,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -1707,7 +1707,7 @@
             "open_issues": 0,
             "owner": "paulmillr",
             "repo": "es6-shim",
-            "stars": 3088,
+            "stars": 3089,
             "topics": [
               "ecmascript",
               "ecmascript6",
@@ -1757,7 +1757,7 @@
             "open_issues": 0,
             "owner": "sindresorhus",
             "repo": "object-assign",
-            "stars": 918,
+            "stars": 919,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -1910,7 +1910,7 @@
             "open_issues": 0,
             "owner": "mathiasbynens",
             "repo": "String.prototype.codePointAt",
-            "stars": 55,
+            "stars": 56,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -2289,7 +2289,7 @@
             "open_issues": 17,
             "owner": "acornjs",
             "repo": "acorn",
-            "stars": 11480,
+            "stars": 11483,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -2331,7 +2331,7 @@
             "open_issues": 44,
             "owner": "estree",
             "repo": "estree",
-            "stars": 5439,
+            "stars": 5438,
             "topics": [
               "ast",
               "estree",
@@ -2385,7 +2385,7 @@
             "open_issues": 178,
             "owner": "benjamn",
             "repo": "recast",
-            "stars": 5255,
+            "stars": 5256,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -2591,7 +2591,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:26:29.629Z",
+    "last_updated": "2026-11-28T21:28:27.630Z",
     "original_repository_info": {
       "archived": false,
       "description": "An aggregation of tooling for using ES6 today",
