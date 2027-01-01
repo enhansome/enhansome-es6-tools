@@ -15,11 +15,11 @@
             "id": 24560307,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T01:42:08Z",
-            "open_issues": 741,
+            "last_commit": "2027-01-01T02:10:29Z",
+            "open_issues": 740,
             "owner": "babel",
             "repo": "babel",
-            "stars": 44079,
+            "stars": 44106,
             "topics": [
               "ast",
               "babel",
@@ -48,7 +48,7 @@
             "open_issues": 292,
             "owner": "google",
             "repo": "traceur-compiler",
-            "stars": 8118,
+            "stars": 8112,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -65,11 +65,11 @@
             "id": 30953633,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:10:10Z",
+            "last_commit": "2026-12-14T09:33:16Z",
             "open_issues": 37,
             "owner": "lebab",
             "repo": "lebab",
-            "stars": 5627,
+            "stars": 5626,
             "topics": [
               "compiler",
               "es2015",
@@ -96,7 +96,7 @@
             "open_issues": 81,
             "owner": "meta",
             "repo": "regenerator",
-            "stars": 3820,
+            "stars": 3817,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -117,7 +117,7 @@
             "open_issues": 14,
             "owner": "babel",
             "repo": "babelify",
-            "stars": 1673,
+            "stars": 1671,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -138,7 +138,7 @@
             "open_issues": 12,
             "owner": "esnext",
             "repo": "es6-module-transpiler",
-            "stars": 1199,
+            "stars": 1198,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -159,7 +159,7 @@
             "open_issues": 15,
             "owner": "thlorenz",
             "repo": "es6ify",
-            "stars": 591,
+            "stars": 592,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -340,11 +340,11 @@
                 "id": 24635108,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-05T03:13:13Z",
+                "last_commit": "2026-12-22T15:53:16Z",
                 "open_issues": 33,
                 "owner": "babel",
                 "repo": "gulp-babel",
-                "stars": 1305,
+                "stars": 1306,
                 "topics": [
                   "babel",
                   "gulp-plugin"
@@ -570,7 +570,7 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2022-12-07T17:51:37Z",
-                "open_issues": 81,
+                "open_issues": 83,
                 "owner": "TypeStrong",
                 "repo": "grunt-ts",
                 "stars": 326,
@@ -963,11 +963,11 @@
             "id": 24963784,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-14T17:40:16Z",
-            "open_issues": 67,
+            "last_commit": "2026-12-05T17:11:38Z",
+            "open_issues": 69,
             "owner": "babel",
             "repo": "babel-loader",
-            "stars": 4832,
+            "stars": 4831,
             "topics": [
               "babel",
               "loader",
@@ -992,7 +992,7 @@
             "open_issues": 233,
             "owner": "s-panferov",
             "repo": "awesome-typescript-loader",
-            "stars": 2335,
+            "stars": 2333,
             "topics": [
               "loader",
               "typescript",
@@ -1115,7 +1115,7 @@
             "language": "JavaScript",
             "license": null,
             "last_commit": "2017-03-02T09:02:46Z",
-            "open_issues": 4,
+            "open_issues": 3,
             "owner": "brn",
             "repo": "typescript-middleware",
             "stars": 9,
@@ -1416,11 +1416,11 @@
             "id": 24963784,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-14T17:40:16Z",
-            "open_issues": 67,
+            "last_commit": "2026-12-05T17:11:38Z",
+            "open_issues": 69,
             "owner": "babel",
             "repo": "babel-loader",
-            "stars": 4832,
+            "stars": 4831,
             "topics": [
               "babel",
               "loader",
@@ -1445,7 +1445,7 @@
             "open_issues": 6,
             "owner": "ModuleLoader",
             "repo": "es-module-loader",
-            "stars": 2206,
+            "stars": 2203,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -1648,11 +1648,11 @@
             "id": 11481338,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T11:30:35Z",
-            "open_issues": 42,
+            "last_commit": "2027-01-01T21:02:27Z",
+            "open_issues": 44,
             "owner": "zloirock",
             "repo": "core-js",
-            "stars": 25514,
+            "stars": 25508,
             "topics": [
               "ecmascript-proposals",
               "es2015",
@@ -1686,7 +1686,7 @@
             "open_issues": 26,
             "owner": "stefanpenner",
             "repo": "es6-promise",
-            "stars": 7243,
+            "stars": 7238,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -1707,7 +1707,7 @@
             "open_issues": 0,
             "owner": "paulmillr",
             "repo": "es6-shim",
-            "stars": 3089,
+            "stars": 3086,
             "topics": [
               "ecmascript",
               "ecmascript6",
@@ -1733,7 +1733,7 @@
             "open_issues": 18,
             "owner": "inexorabletash",
             "repo": "polyfill",
-            "stars": 1349,
+            "stars": 1346,
             "topics": [
               "javascript",
               "polyfills"
@@ -1757,7 +1757,7 @@
             "open_issues": 0,
             "owner": "sindresorhus",
             "repo": "object-assign",
-            "stars": 919,
+            "stars": 921,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -2231,7 +2231,7 @@
             "open_issues": 42,
             "owner": "gandm",
             "repo": "language-babel",
-            "stars": 471,
+            "stars": 470,
             "topics": [
               "atom",
               "babel",
@@ -2285,11 +2285,11 @@
             "id": 5932749,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-11-09T08:44:11Z",
-            "open_issues": 17,
+            "last_commit": "2026-12-28T11:13:55Z",
+            "open_issues": 23,
             "owner": "acornjs",
             "repo": "acorn",
-            "stars": 11486,
+            "stars": 11497,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -2310,7 +2310,7 @@
             "open_issues": 292,
             "owner": "google",
             "repo": "traceur-compiler",
-            "stars": 8118,
+            "stars": 8112,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -2377,15 +2377,15 @@
           "repo_info": {
             "archived": false,
             "description": "JavaScript syntax tree transformer, nondestructive pretty-printer, and automatic source map generator",
-            "homepage": null,
+            "homepage": "https://npmjs.com/package/recast",
             "id": 5905681,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-09T00:29:58Z",
-            "open_issues": 178,
+            "last_commit": "2027-01-01T19:15:59Z",
+            "open_issues": 54,
             "owner": "benjamn",
             "repo": "recast",
-            "stars": 5259,
+            "stars": 5262,
             "topics": []
           },
           "first_seen": "2026-08-28T23:21:04.321Z"
@@ -2591,7 +2591,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T12:08:38.268Z",
+    "last_updated": "2027-01-01T21:03:12.810Z",
     "original_repository_info": {
       "archived": false,
       "description": "An aggregation of tooling for using ES6 today",
@@ -2603,7 +2603,7 @@
       "open_issues": 14,
       "owner": "addyosmani",
       "repo": "es6-tools",
-      "stars": 3972,
+      "stars": 3971,
       "topics": []
     },
     "original_repository_sha": "0f2b035833ad9c7158e216f2ffc6bd3774e9689c",
